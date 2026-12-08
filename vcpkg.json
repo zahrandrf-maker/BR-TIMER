@@ -1,0 +1,7 @@
+{
+  "name": "br-timer",
+  "version-string": "0.2.1",
+  "dependencies": [
+    "glew"
+  ]
+}
